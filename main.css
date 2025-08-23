@@ -7,13 +7,17 @@ body{
 }
 
 h1{
-    font-size: 180%;
-    color: #0033cc;
+    font-size: 190%;
+    color: #ffffff;
 }
 
 h2{
-    font-size: 140%;
-    border-bottom: 3px solid #0033cc;
+    font-size: 150%;
+}
+
+s1{
+    font-size: 90%;
+    color: #ffffff;
 }
 
 ul{
@@ -21,4 +25,8 @@ ul{
 }
 
 /* create's a 'content' class with specified background color feature */
-.content { background-color: blue; }
+.content {
+    background-color: blue;
+    text-align: center;
+    padding: 5px;
+}
